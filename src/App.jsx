@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { MonitorPlay, Search } from "lucide-react";
 import axios from "axios";
-
 const API_KEY = import.meta.env.VITE_TMDB_KEY;
 
 const App = () => {
