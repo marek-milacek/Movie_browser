@@ -33,7 +33,7 @@ A modern, responsive web application for discovering movies using the TMDB (The 
 1. **Clone the repository**
 
     ```bash
-    git clone <your-repo-url>
+    git clone https://github.com/marek-milacek/Movie_browser.git
     cd movie-finder
     ```
 
